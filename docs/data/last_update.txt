@@ -1,3 +1,3 @@
-Last updated: 2026-12-07 03:59:30 UTC
+Last updated: 2026-12-08 08:01:42 UTC
 Data sources: RSOE EDIS, ReliefWeb, EMSC
-Run number: 547
+Run number: 548
